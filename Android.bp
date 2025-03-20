@@ -37,6 +37,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
+    ignore_max_page_size: true,
     compile_multilib: "both",
     vendor: true,
     relative_install_path: "soundfx",
