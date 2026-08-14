@@ -12,25 +12,33 @@ android_app_import {
 }
 
 cc_prebuilt_library_shared {
-    name: "libv4a_re",
+    name: "libv4a_aidl",
     installable: true,
     strip: {
         none: true,
     },
     target: {
         android_arm: {
-            srcs: ["vendor/lib/soundfx/libv4a_re.so"],
+            srcs: ["vendor/lib/soundfx/libv4a_aidl.so"],
             shared_libs: [
                 "liblog",
+                "libbinder_ndk",
+                "libbase",
+                "libfmq",
+                "libcutils",
                 "libm",
                 "libdl",
                 "libc",
             ],
         },
         android_arm64: {
-            srcs: ["vendor/lib64/soundfx/libv4a_re.so"],
+            srcs: ["vendor/lib64/soundfx/libv4a_aidl.so"],
             shared_libs: [
                 "liblog",
+                "libbinder_ndk",
+                "libbase",
+                "libfmq",
+                "libcutils",
                 "libm",
                 "libdl",
                 "libc",
